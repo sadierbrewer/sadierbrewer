@@ -1,16 +1,21 @@
-## Hi there 👋
+# Sadie Brewer
+Cybersecurity student
 
-<!--
-**sadiebrewerr/Sadiebrewerr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Education & Certifications 
+-Google Cybersecurity Professional Certificate - In Progress
 
-Here are some ideas to get you started:
+## Technical Skills
+-Linux
+-Python
+-Networking
+-Security Frameworks
+-SIEM Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+-Security Operations
+-Threat Detection
+-Network Security
+-Information Security 
+
+## Projects
+-Projects and practical exercises will be added as I progress through my training.
